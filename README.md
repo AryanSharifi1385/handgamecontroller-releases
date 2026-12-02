@@ -1,6 +1,8 @@
-# HandGame Controller — Official Releases
+# HandGame Controller - Official Releases
 
 This repository contains public customer-facing installers and release information for HandGame Controller.
+
+**Official website:** https://handgamecontroller.dpdns.org/
 
 ## Current release
 
@@ -12,18 +14,25 @@ This repository contains public customer-facing installers and release informati
 
 ## Installation
 
-1. Download the installer from the v1.0.2 release assets.
+1. Download the installer from the [v1.0.2 release assets](https://github.com/AryanSharifi1385/handgamecontroller-releases/releases/tag/v1.0.2).
 2. Verify the SHA-256 checksum against `SHA256SUMS.txt`.
 3. Run the installer and follow the setup wizard.
 4. Launch HandGame Controller and follow the included setup guide.
 
+## Licensing and purchase
+
+**Downloading the installer is free; using protected features requires a valid license.**
+
+To obtain a license, use the official website:
+https://handgamecontroller.dpdns.org/license/
+
+Already downloaded or installed HandGame Controller? Choose the **License only** option on the website. You do not need to download or purchase the installer again; your license activates the copy you already have.
+
+**Important:** Online checkout and automatic license delivery are not enabled yet while payment and payout arrangements are being finalized. No payment is currently accepted through the website. Do not send money to unofficial accounts or individuals claiming to sell licenses. Check the official website for availability.
+
 ## Security note
 
 The current installer is not code-signed. Windows SmartScreen may display an unknown-publisher warning. Verify the checksum before running it.
-
-## Licensing
-
-A valid HandGame Controller license is required for protected features. Purchase and automated key delivery are not yet enabled; license requests are currently handled manually.
 
 ## Repository scope
 
