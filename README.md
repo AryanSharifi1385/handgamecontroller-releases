@@ -6,7 +6,7 @@ This repository contains public customer-facing installers and release informati
 
 ## Current release
 
-- Version: **1.0.2**
+- Version: **1.0.7**
 - Installer: `HandGameController_Setup.exe`
 - Platform: Windows 10/11 (64-bit)
 - Installer size: 163,260,784 bytes
